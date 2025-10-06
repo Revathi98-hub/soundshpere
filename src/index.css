@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* SoundSphere Festive Theme */
+    --background: 220 75% 8%;
+    --foreground: 0 0% 100%;
+
+    --card: 220 70% 12%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 220 70% 10%;
+    --popover-foreground: 0 0% 100%;
+
+    /* Navy Blue Primary */
+    --primary: 220 75% 15%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Gold Accent */
+    --secondary: 51 100% 50%;
+    --secondary-foreground: 220 75% 15%;
+
+    /* Red Festive */
+    --accent: 355 76% 57%;
+    --accent-foreground: 0 0% 100%;
+
+    --muted: 220 50% 20%;
+    --muted-foreground: 0 0% 70%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 50% 25%;
+    --input: 220 50% 20%;
+    --ring: 51 100% 50%;
+
+    --radius: 0.75rem;
+
+    /* Custom Design Tokens */
+    --gold: 51 100% 50%;
+    --gold-glow: 51 100% 60%;
+    --navy: 220 75% 15%;
+    --navy-dark: 220 75% 8%;
+    --festive-red: 355 76% 57%;
+    
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(220, 75%, 15%) 0%, hsl(220, 75%, 8%) 100%);
+    --gradient-gold: linear-gradient(135deg, hsl(51, 100%, 50%) 0%, hsl(45, 100%, 60%) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(220, 70%, 12%) 0%, hsl(220, 70%, 8%) 100%);
+    
+    /* Shadows */
+    --shadow-glow-gold: 0 0 40px hsl(51, 100%, 50%, 0.4);
+    --shadow-glow-red: 0 0 30px hsl(355, 76%, 57%, 0.3);
+    --shadow-card: 0 10px 30px -10px hsl(0, 0%, 0%, 0.5);
+    
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+  }
+}
+
+/* Custom Utility Classes */
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
